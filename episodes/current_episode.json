@@ -1,0 +1,43 @@
+{
+  "title": "Phool Ki Ladai",
+  "duration_sec": 60,
+  "aspect": "9:16",
+  "dialogue": false,
+  "comedy": false,
+  "mood": "emotional fighting",
+  "beats": [
+    {
+      "t": "00:00-00:04",
+      "shot": "low 3/4 dolly-in Teal + pink flower, foreground grass blur"
+    },
+    {
+      "t": "00:04-00:09",
+      "shot": "whip-pan low villain reveal, flower snatch, Teal shocked close-up"
+    },
+    {
+      "t": "00:09-00:19",
+      "shot": "over-shoulder Yellow steps forward, handheld tension"
+    },
+    {
+      "t": "00:20-00:43",
+      "shot": "orbit action, Dutch 8-12deg impacts, hit-stop, flower slow-mo 00:41 silence"
+    },
+    {
+      "t": "00:44-00:53",
+      "shot": "cliff orbit embers, final clash, villain knocked off"
+    },
+    {
+      "t": "00:54-01:00",
+      "shot": "crane pull-back golden hour, heroes smile with flower"
+    }
+  ],
+  "sfx_rules": {
+    "max_layers_per_action": 2,
+    "impact_offset_frames": 1,
+    "foley_db": -18,
+    "hits_db": -6,
+    "ambience_db": -24,
+    "music_duck_db": -5,
+    "silence_at": "00:41"
+  }
+}

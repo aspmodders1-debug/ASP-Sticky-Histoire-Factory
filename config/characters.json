@@ -1,0 +1,25 @@
+{
+  "lock": "ASP Motion demo sticky design - DO NOT REDESIGN",
+  "yellow_hero": {
+    "body": "yellow sticky, thin tapered limbs, big round head, black outline",
+    "scarf": "red flowing ribbon",
+    "shoes": "black oval",
+    "face": "flat 2D expressive, eyebrows"
+  },
+  "teal_friend": {
+    "body": "teal/cyan sticky, thin tapered limbs, big round head, black outline",
+    "scarf": "yellow flowing ribbon",
+    "shoes": "black oval",
+    "face": "flat 2D expressive, eyebrows"
+  },
+  "villain": {
+    "body": "tall black blocky Minecraft-inspired, horns, bold outline, limbs attached to torso sockets"
+  },
+  "rules": [
+    "heroes >=1.1 units apart, >=1.6 in fight",
+    "feet y>=0 ground contact",
+    "hip/shoulder pivots only",
+    "no clipping/overlap",
+    "scarf chain wave, never stiff rod"
+  ]
+}
