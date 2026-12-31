@@ -1,0 +1,38 @@
+name: Render Sticky Story
+on:
+  workflow_dispatch:
+    inputs:
+      size:
+        description: Render size
+        default: 540x960
+      budget:
+        description: Seconds per render round
+        default: '1500'
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - name: Restore asset packs
+        run: |
+          for n in notes.pack sfx.pack; do cat assets/$n.b64.* | base64 -d > assets/$n; done
+          ls -lh assets/*.pack
+      - name: Setup engine (no voice download)
+        run: |
+          python -m pip install -q numpy scipy opencv-python-headless pycairo xatlas imageio-ffmpeg onnxruntime piper-tts
+          python scripts/kahani.py setup --bina-awaaz
+      - name: Render sample episode
+        run: |
+          cp -r examples/namoona episode_run
+          python scripts/kahani.py render episode_run --size ${{ inputs.size }} --budget ${{ inputs.budget }} || true
+          ls -lh episode_run
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sticky-story-video
+          path: |
+            episode_run/*.mp4
+            episode_run/*.jpg
+          if-no-files-found: warn
