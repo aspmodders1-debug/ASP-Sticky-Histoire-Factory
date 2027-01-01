@@ -1,0 +1,5 @@
+# Light tools — GitHub Actions ubuntu runner par bina GPU chalenge
+moviepy>=2.0
+faster-whisper>=1.0
+# LosslessCut GUI app hai; headless mein usi kaam ke liye ffmpeg stream-copy
+# (tools/lossless_trim.py) — koi extra package nahi chahiye.

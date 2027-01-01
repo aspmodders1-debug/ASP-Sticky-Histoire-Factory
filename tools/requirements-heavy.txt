@@ -1,0 +1,8 @@
+# Heavy tools — torch + bade model download. GitHub runner (CPU, ~16GB RAM,
+# 6 ghante limit) par install ho sakte hain lekin CPU inference bahut slow.
+# Alag workflow/job mein chalao, render job ke saath mat milao.
+whisperx
+audiocraft
+chatterbox-tts
+# Fish Speech PyPI par saaf package nahi hai — GitHub repo clone + model
+# weights (fish-speech) alag se chahiye, isliye yahan pin nahi kiya.
